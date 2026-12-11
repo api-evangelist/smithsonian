@@ -86,14 +86,17 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Smithsonian Agentic Access](https://apis.io/agentic-access/smithsonian/smithsonian-agentic-access/)
+- [Smithsonian Institution Agentic Access](https://apis.io/agentic-access/smithsonian/smithsonian-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (5)
 
 The data models the API reads and writes.
 
 - [Smithsonian Collection Object](https://apis.io/schemas/smithsonian/smithsonian-collection-object/)
+- [ContentResponse](https://apis.io/schemas/smithsonian/smithsonian-content-response/)
 - [Smithsonian Search Response](https://apis.io/schemas/smithsonian/smithsonian-search-response/)
+- [StatsResponse](https://apis.io/schemas/smithsonian/smithsonian-stats-response/)
+- [TermsResponse](https://apis.io/schemas/smithsonian/smithsonian-terms-response/)
 
 #### JSON-LD (1)
 
@@ -111,8 +114,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Smithsonian Content Response Example](https://apis.io/examples/smithsonian/smithsonian-content-response-example/)
-- [Smithsonian Search Response Example](https://apis.io/examples/smithsonian/smithsonian-search-response-example/)
+- [Smithsonian Institution Content Response Example](https://apis.io/examples/smithsonian/smithsonian-content-response-example/)
+- [Smithsonian Institution Search Response Example](https://apis.io/examples/smithsonian/smithsonian-search-response-example/)
 
 #### Collections (3)
 
@@ -122,36 +125,37 @@ Postman and Open Collection request collections.
 - [Smithsonian Open Access content metrics API](https://apis.io/collections/smithsonian/open-smithsonian-metrics-api/)
 - [Smithsonian Open Access content search API](https://apis.io/collections/smithsonian/open-smithsonian-search-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Smithsonian Institution — jsonschema rules](https://apis.io/rules/smithsonian/smithsonian-jsonschema-spectral-rules/)
+- [Smithsonian Institution API Rules](https://apis.io/rules/smithsonian/smithsonian-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Smithsonian Authentication](https://apis.io/security/smithsonian/smithsonian-authentication/)
-- [Smithsonian Domain Security](https://apis.io/security/smithsonian/smithsonian-domain-security/)
+- [Smithsonian Institution Authentication](https://apis.io/security/smithsonian/smithsonian-authentication/)
+- [Smithsonian Institution Domain Security](https://apis.io/security/smithsonian/smithsonian-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Smithsonian Plans Pricing](https://apis.io/plans/smithsonian/smithsonian-plans-pricing/)
+- [Smithsonian Institution Plans Pricing](https://apis.io/plans/smithsonian/smithsonian-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Smithsonian Rate Limits](https://apis.io/rate-limits/smithsonian/smithsonian-rate-limits/)
+- [Smithsonian Institution Rate Limits](https://apis.io/rate-limits/smithsonian/smithsonian-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Smithsonian Finops](https://apis.io/finops/smithsonian/smithsonian-finops/)
+- [Smithsonian Institution Finops](https://apis.io/finops/smithsonian/smithsonian-finops/)
 
 ## Where to find this API
 
@@ -165,18 +169,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 33.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 56.7 |
+| Contract quality | 63.5 |
 | Contract governance | 9.8 |
-| Operational transparency | 21.1 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 30.3** — agent-ready
+**Agent readiness 34.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -187,7 +191,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -199,8 +203,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/smithsonian/](https://apis.io/providers/smithsonian/).
 
