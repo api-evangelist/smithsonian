@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Smithsonian Institution Open Access REST API providing search and retrieval of over 4.7 million digitized objects, images, 3D models, and metadata across 19 museums and research centers. All content is released under CC0 (public domain) and covers art and design, history and culture, and science and technology collections.
+Smithsonian Institution Open Access REST API providing search and retrieval of over 4.7 million digitized objects, images, 3D models, and metadata across 19 museums and research centers. All content is released under CC0 (public domain) and covers art and design, history and culture, and science and technology collections. The API offers endpoints for content lookup, statistical metrics, and powerful search capabilities, enabling developers to integrate rich cultural heritage data into applications, research projects, and educational tools. Access requires a free API key obtained via the Smithsonian Open Access signup portal.
 
 **Areas:** Museums · Open Access · Cultural Heritage · Collection · Image · 3D Models · Public Domain · CC0
 
